@@ -4,7 +4,7 @@ import os
 
 REASON = (
     "I'm late because my cat sat on my keys, then looked at me like the "
-    "door was a subscription I hadn't renewed."
+    "door was a subscription I forgot to renew."
 )
 
 
